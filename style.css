@@ -1,0 +1,111 @@
+@font-face{
+    font-family:"Lumenharmaa";
+    src:url("Lumenharmaa.ttf") format("truetype");
+  
+
+  
+
+}
+@font-face{
+    
+    font-family: "Soul Sister";
+    src: url("Soul\ Sister.ttf") format ("truetype");  
+}
+@font-face{
+      font-family: "Music for empty apartments";
+    src: url("Music\ for\ empty\ apartments.ttf") format ("truetype");
+}
+body{
+width:100vw;
+height:100vh;
+display:flex;
+flex-direction:column;
+background-color:rgb(193, 193, 193);
+font-family: "Music for empty apartments"; 
+
+
+}
+section{
+    width: 50%;
+    height:95%;
+display:flex;
+flex-direction:column;
+color:rgb(52, 25, 25);
+padding:2%;
+ font-family: "musicforemptyapartments"; 
+border-radius:5%;
+
+}
+
+
+.homenav{
+height:2%;
+width:60%;
+    display:flex;
+    flex-direction:row;
+  padding:2%;
+
+
+}
+.plink{
+height:100%;
+width:100%;
+font-size: 100%;
+}
+
+#right_bar{
+height:auto;
+width: 40%;
+display:flex;
+flex-direction:column;
+padding: 2%;
+justify-content:right;
+font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+color:rgb(2, 60, 60);
+}
+
+.detail1{
+padding: 2%;
+width: 50%;
+    height:auto;
+    
+}
+.detail2{
+padding: 2%;
+width: 50%;
+    height:auto;
+
+border-radius:5%;
+}
+
+#sub_body{
+    display:flex;
+    flex: direction;
+}
+#title{
+    display: flex;
+    flex-direction:row;
+    width: 70%;
+height: 10%;
+font-family:"Soul Sister";
+font-size:xx-large;
+padding:2%;
+
+
+}
+#bridge{
+
+    mix-blend-mode: exclusion;
+}
+
+h1{
+font-family:"lumenharmaa";    
+}
+
+h3{
+    font-family:"lumenharmaa";
+}
+
+h4{
+    font-family:"lumenharmaa";
+}
